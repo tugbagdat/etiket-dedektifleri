@@ -1,12 +1,7 @@
-import React from "react";
-import { analyzeRisks, extractIngredients } from "./risk";, { useMemo, useState } from "react";
+import React, { useMemo, useState } from "react";
+import { analyzeRisks, extractIngredients } from "./risk";
 import Tesseract from "tesseract.js";
 import Traffic from "./components/Traffic.jsx";
-import Results from "./components/Results.jsx";
-import BarcodeScanner from "./components/BarcodeScanner.jsx";
-import { parseNutritionFromText, extractLikelyProductName } from "./utils/ocrParse.js";
-import { fetchByBarcode, searchByName } from "./utils/openfoodfacts.js";
-import { normalizeNutrients } from "./utils/nutri.js";
 
 function fileToDataUrl(file){
   return new Promise((resolve, reject) => {
