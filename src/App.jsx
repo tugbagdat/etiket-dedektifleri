@@ -1,4 +1,4 @@
-import React
+import React from "react";
 import { analyzeRisks, extractIngredients } from "./risk";, { useMemo, useState } from "react";
 import Tesseract from "tesseract.js";
 import Traffic from "./components/Traffic.jsx";
